@@ -1,0 +1,11 @@
+{% extends "layout.html" %}
+{% block content %}
+<h2>Admin Register</h2>
+<form method="POST">
+    <div class="mb-3">
+        <label>Email</label>
+        <input type="email" name="email" class="form-control" required placeholder="admin@adhiyamaan.in">
+    </div>
+    <button type="submit" class="btn btn-primary">Send OTP</button>
+</form>
+{% endblock %}

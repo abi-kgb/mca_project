@@ -1,0 +1,15 @@
+{% extends "layout.html" %}
+{% block content %}
+<h2>Verify OTP</h2>
+<form method="POST">
+    <div class="mb-3">
+        <label>OTP (Check Console)</label>
+        <input type="text" name="otp" class="form-control" required>
+    </div>
+    <div class="mb-3">
+        <label>Set Password</label>
+        <input type="password" name="password" class="form-control" required>
+    </div>
+    <button type="submit" class="btn btn-success">Verify & Register</button>
+</form>
+{% endblock %}
